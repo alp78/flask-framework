@@ -15,10 +15,10 @@ app.config.update(
     MAIL_SERVER='smtp.googlemail.com',
     MAIL_PORT=465,
     MAIL_USE_SSL=True,
-    MAIL_USERNAME = 'your-account',
+    MAIL_USERNAME = '******',
     MAIL_PASSWORD = 'your-password',
-    MAIL_DEFAULT_SENDER = 'you@example.com',
-    SECURITY_EMAIL_SENDER = 'you@example.com'
+    MAIL_DEFAULT_SENDER = '************',
+    SECURITY_EMAIL_SENDER = '*************'
 )
 
 # imports for "flask shell" interactive python
